@@ -30,7 +30,7 @@ const toggleHot = (id: number) => {
 </template>
 <style scoped>
 .hot{
-    background-color: green;
+    background-color: blueviolet;
     margin: 4px 0;
     padding: 12px;
     border-radius: 12px;

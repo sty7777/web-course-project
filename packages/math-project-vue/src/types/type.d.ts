@@ -27,7 +27,7 @@ interface ZhiHuHot {
 
 interface Target {
   id: number
-  title: string
+  title:string
   url: string
   type: string
   created: number
