@@ -25,7 +25,8 @@ onMounted(()=>{
 })
 
 onUnmounted(()=>{
-  timer&&clearInterval(timer)
+  timer&&clearInterval(timer
+
 })
 
 
